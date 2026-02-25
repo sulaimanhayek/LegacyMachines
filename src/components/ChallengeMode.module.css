@@ -1,0 +1,277 @@
+.challenge {
+  padding: 1rem 0;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.tab {
+  padding: 8px 20px;
+  border: 2px solid #ddd;
+  background: #fff;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #666;
+}
+
+.tab:hover {
+  border-color: #e8833a;
+  color: #e8833a;
+}
+
+.tabActive {
+  background: #e8833a;
+  border-color: #e8833a;
+  color: #fff;
+}
+
+.difficultyRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.diffLabel {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #555;
+}
+
+.diffBtn {
+  padding: 4px 14px;
+  border: 2px solid #ddd;
+  background: #fff;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #666;
+}
+
+.diffBtn:hover {
+  border-color: #6c5ce7;
+}
+
+.diffBtnActive {
+  background: #6c5ce7;
+  border-color: #6c5ce7;
+  color: #fff;
+}
+
+.scoreBar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+  padding: 10px 16px;
+  background: #f8f6f0;
+  border-radius: 8px;
+}
+
+.scoreItem {
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.scoreValue {
+  font-weight: 700;
+  color: #e8833a;
+  font-size: 1rem;
+}
+
+.prompt {
+  background: #fff;
+  border: 2px solid #eee;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.promptLabel {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #aaa;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.promptText {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #333;
+  font-family: 'Courier New', monospace;
+  letter-spacing: 4px;
+}
+
+/* Decode challenge: show punch pattern */
+.punchDisplay {
+  display: flex;
+  gap: 2px;
+  margin-top: 12px;
+}
+
+.punchCol {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  align-items: center;
+}
+
+.punchColLabel {
+  font-size: 0.65rem;
+  color: #aaa;
+  margin-bottom: 2px;
+  font-weight: 600;
+}
+
+.punchDot {
+  width: 16px;
+  height: 12px;
+  background: #f0ebe0;
+  border-radius: 2px;
+  border: 1px solid #ddd;
+}
+
+.punchDotActive {
+  background: #333;
+  border-color: #333;
+}
+
+.punchRowLabel {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  justify-content: flex-end;
+  margin-right: 4px;
+}
+
+.punchRowLabelText {
+  width: 20px;
+  height: 12px;
+  font-size: 0.6rem;
+  color: #888;
+  text-align: right;
+  line-height: 12px;
+  font-weight: 600;
+}
+
+.answerArea {
+  margin-bottom: 20px;
+}
+
+.answerInput {
+  padding: 10px 16px;
+  font-size: 1.1rem;
+  font-family: 'Courier New', monospace;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 400px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.answerInput:focus {
+  outline: none;
+  border-color: #6c5ce7;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.submitBtn {
+  padding: 10px 24px;
+  background: #6c5ce7;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.submitBtn:hover {
+  background: #5a4bd1;
+}
+
+.hintBtn {
+  padding: 10px 20px;
+  background: transparent;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  color: #888;
+  transition: all 0.2s;
+}
+
+.hintBtn:hover {
+  border-color: #e8833a;
+  color: #e8833a;
+}
+
+.nextBtn {
+  padding: 10px 24px;
+  background: #33aa33;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.nextBtn:hover {
+  background: #2a8a2a;
+}
+
+.feedback {
+  margin-top: 16px;
+  padding: 14px 18px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.feedbackCorrect {
+  background: #e8f5e9;
+  color: #2e7d32;
+  border: 2px solid #a5d6a7;
+}
+
+.feedbackIncorrect {
+  background: #fce4ec;
+  color: #c62828;
+  border: 2px solid #ef9a9a;
+}
+
+.hint {
+  margin-top: 12px;
+  padding: 12px 16px;
+  background: #fff8e1;
+  border: 2px solid #ffe082;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  color: #8a6d00;
+  line-height: 1.5;
+}
+
+.hintLabel {
+  font-weight: 700;
+  margin-right: 6px;
+}

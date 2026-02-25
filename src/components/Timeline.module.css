@@ -1,0 +1,125 @@
+.timeline {
+  padding: 1rem 0;
+  overflow-x: auto;
+}
+
+.intro {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+.track {
+  display: flex;
+  gap: 0;
+  position: relative;
+  padding: 40px 0 20px;
+  min-width: max-content;
+}
+
+/* The connecting line */
+.track::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 20px;
+  right: 20px;
+  height: 3px;
+  background: linear-gradient(90deg, #e8833a, #6c5ce7);
+  z-index: 0;
+}
+
+.milestone {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 200px;
+  flex-shrink: 0;
+  z-index: 1;
+  cursor: default;
+}
+
+.dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #e8833a;
+  border: 3px solid #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  z-index: 2;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.milestone:hover .dot {
+  transform: scale(1.3);
+  background: #6c5ce7;
+}
+
+.icon {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+.year {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #e8833a;
+  margin-top: 12px;
+}
+
+.milestone:hover .year {
+  color: #6c5ce7;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  margin-top: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  border: 2px solid #f0ebe0;
+  width: 180px;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.milestone:hover .card {
+  border-color: #6c5ce7;
+  transform: translateY(-4px);
+}
+
+.title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 6px;
+  line-height: 1.3;
+}
+
+.desc {
+  font-size: 0.78rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+.funFact {
+  background: #fff8e6;
+  border-radius: 8px;
+  padding: 8px 10px;
+  margin-top: 8px;
+  font-size: 0.72rem;
+  color: #8a6d00;
+  line-height: 1.4;
+}
+
+.funFactLabel {
+  font-weight: 700;
+}
+
+.scrollHint {
+  text-align: center;
+  font-size: 0.8rem;
+  color: #aaa;
+  margin-top: 16px;
+}

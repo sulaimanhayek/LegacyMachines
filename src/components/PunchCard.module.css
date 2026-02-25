@@ -1,0 +1,186 @@
+.wrapper {
+  width: 100%;
+  overflow-x: auto;
+  padding: 1rem 0;
+}
+
+.card {
+  background: #fffde6;
+  border: 2px solid #b8a97e;
+  border-radius: 8px;
+  padding: 12px 8px 12px 40px;
+  min-width: 900px;
+  position: relative;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+  font-family: 'Courier New', monospace;
+}
+
+.cardTitle {
+  text-align: center;
+  font-size: 0.7rem;
+  color: #8a7a5a;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.textInput {
+  flex: 1;
+  min-width: 200px;
+  padding: 6px 10px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.85rem;
+  border: 2px solid #d4c89a;
+  border-radius: 6px;
+  background: #fff;
+  text-transform: uppercase;
+}
+
+.textInput:focus {
+  outline: none;
+  border-color: #e8833a;
+}
+
+.clearBtn {
+  padding: 6px 16px;
+  background: #e8833a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.clearBtn:hover {
+  background: #d06a20;
+}
+
+/* Decoded characters row */
+.decodedRow {
+  display: flex;
+  margin-left: 0;
+  margin-bottom: 2px;
+  gap: 0;
+}
+
+.decodedChar {
+  width: 10px;
+  height: 14px;
+  text-align: center;
+  font-size: 8px;
+  color: #e8833a;
+  font-weight: 700;
+  font-family: 'Courier New', monospace;
+  line-height: 14px;
+  flex-shrink: 0;
+}
+
+/* Grid */
+.grid {
+  position: relative;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  height: 14px;
+}
+
+.rowLabel {
+  position: absolute;
+  left: -36px;
+  width: 28px;
+  text-align: right;
+  font-size: 9px;
+  font-weight: 700;
+  color: #8a7a5a;
+  line-height: 14px;
+}
+
+.cells {
+  display: flex;
+  gap: 0;
+}
+
+.cell {
+  width: 10px;
+  height: 12px;
+  border: 1px solid transparent;
+  border-radius: 1px;
+  cursor: pointer;
+  transition: all 0.1s;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.cell:hover {
+  background: rgba(232, 131, 58, 0.2);
+  border-color: #e8833a;
+}
+
+.cellZone {
+  background: rgba(100, 149, 237, 0.04);
+}
+
+.cellDigit {
+  background: rgba(60, 179, 113, 0.04);
+}
+
+.cellPunched {
+  background: #333 !important;
+  border-radius: 2px;
+  box-shadow: inset 0 1px 2px rgba(0,0,0,0.4);
+}
+
+.cellPunched:hover {
+  background: #555 !important;
+}
+
+/* Column number markers */
+.colNumbers {
+  display: flex;
+  margin-left: 0;
+  margin-top: 4px;
+  gap: 0;
+}
+
+.colNumber {
+  width: 10px;
+  text-align: center;
+  font-size: 6px;
+  color: #b8a97e;
+  flex-shrink: 0;
+}
+
+/* Zone/digit separator */
+.zoneSeparator {
+  height: 1px;
+  background: #d4c89a;
+  margin: 1px 0;
+  opacity: 0.5;
+}
+
+/* Hover coordinate tooltip */
+.tooltip {
+  position: fixed;
+  background: #333;
+  color: #fff;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  pointer-events: none;
+  z-index: 100;
+  font-family: 'Courier New', monospace;
+  white-space: nowrap;
+}
